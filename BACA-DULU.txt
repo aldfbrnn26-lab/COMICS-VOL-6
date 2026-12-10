@@ -1,0 +1,15 @@
+PANDUAN WEBSITE COMICS VOLUME 6
+
+1. Upload seluruh isi folder ini ke repository GitHub, bukan hanya index.html.
+2. Logo sudah disertakan di folder assets.
+3. Agar font Designer tampil persis di website:
+   - Buka https://www.dafont.com/designer-2.font
+   - Unduh font Designer.otf dari DaFont (Designer by Artyway).
+   - Ekstrak file ZIP, lalu letakkan Designer.otf ke folder assets.
+   - Pastikan nama file persis: Designer.otf
+4. Aktifkan GitHub Pages melalui Settings > Pages > Deploy from a branch > main > /(root).
+
+Catatan lisensi:
+Halaman DaFont menyatakan font Designer by Artyway gratis untuk penggunaan pribadi.
+Pastikan memperoleh izin/lisensi yang sesuai bila digunakan untuk tujuan komersial.
+Jika file font belum ditambahkan, website otomatis memakai font pengganti yang tersedia.
